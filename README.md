@@ -35,3 +35,15 @@
 ## Status
 
 Public seed repository. Initial executable packet in progress as `seed` -> `v0.1-draft`.
+
+
+---
+
+## Author
+
+**Reuben Bowlby** — Founder, [HUMMBL](https://github.com/hummbl-io)
+
+- GitHub: [@hummbl-dev](https://github.com/hummbl-dev)
+- X/Twitter: [@ReubenBowlby](https://x.com/ReubenBowlby)
+- LinkedIn: [reuben-bowlby](https://www.linkedin.com/in/reuben-bowlby/)
+- Website: [hummbl.io](https://www.hummbl.io)
