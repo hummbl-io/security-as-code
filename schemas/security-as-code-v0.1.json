@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/hummbl-dev/security-as-code/main/schemas/security-as-code-v0.1.json",
+  "$id": "https://raw.githubusercontent.com/hummbl-io/security-as-code/main/schemas/security-as-code-v0.1.json",
   "title": "Security-as-Code v0.1 Packet",
   "type": "object",
   "required": [

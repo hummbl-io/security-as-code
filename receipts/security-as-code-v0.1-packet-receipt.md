@@ -30,5 +30,5 @@
 ## Validation checks executed
 
 - Directory contract check: `docs/`, `schemas/`, `examples/`, `fixtures/valid/`, `fixtures/invalid/`, `receipts/`
-- Structural review against `docs/as-code/pr-checklist.md` and `hummbl-dev#70`
+- Structural review against `docs/as-code/pr-checklist.md` and `hummbl-io#70`
 - Negative fixture includes version invalid, empty authority boundary, empty receipt fields, and permissive secret boundary status.
