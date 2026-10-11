@@ -16,3 +16,8 @@ build/
 id_rsa
 id_ed25519
 id_ecdsa
+
+# HUMMBL fleet
+_internal/
+_between/
+_external/
