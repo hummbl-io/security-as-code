@@ -36,7 +36,6 @@
 
 Public seed repository. Initial executable packet in progress as `seed` -> `v0.1-draft`.
 
-
 ## HUMMBL Ecosystem
 
 This repo is part of the [HUMMBL](https://github.com/hummbl-io) AI governance architecture.
