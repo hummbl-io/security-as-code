@@ -40,18 +40,16 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - name: Run tests if pytest available
+      - name: Install pinned schema validation dependencies
         run: |
-          if [ -f requirements.txt ] || [ -f pyproject.toml ] || [ -f setup.py ]; then
-            pip install pytest --quiet
-            pip install -e . --quiet 2>/dev/null || pip install -r requirements.txt --quiet 2>/dev/null || true
-            pytest --tb=short 2>&1 || echo "::warning::Tests failed or no tests found"
-          else
-            echo "No Python project files found, skipping tests"
-          fi
+          python -m pip install --only-binary=:all: --require-hashes -r tests/requirements.txt
+      - name: Check the v0.1 packet and fixtures
+        run: python -m unittest -v tests/test_security_packet.py
 
   node-tests:
     runs-on: ubuntu-latest
