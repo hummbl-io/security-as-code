@@ -32,6 +32,24 @@
 - Fixtures: [`fixtures/valid/security-check-v0.1.valid.json`](fixtures/valid/security-check-v0.1.valid.json), [`fixtures/invalid/security-check-v0.1.invalid.json`](fixtures/invalid/security-check-v0.1.invalid.json)
 - Receipt: [`receipts/security-as-code-v0.1-packet-receipt.md`](receipts/security-as-code-v0.1-packet-receipt.md)
 
+## Validate the v0.1 packet
+
+From the repository root, use Python 3.12 in a virtual environment.
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install --only-binary=:all: --require-hashes -r tests/requirements.txt
+.venv/bin/python -m unittest -v tests/test_security_packet.py
+```
+
+The tests check the schema, accept the example and valid fixture, and compare
+the invalid fixture's errors by field and schema rule. They also remove each
+required receipt in turn to confirm the schema rejects the incomplete packet.
+After dependency installation the tests run offline.
+
+A pass describes the structure of the checked JSON files. It does not run the
+security checks described in the packet, verify evidence, or grant approval.
+
 ## Status
 
 Public seed repository. Initial executable packet in progress as `seed` -> `v0.1-draft`.
